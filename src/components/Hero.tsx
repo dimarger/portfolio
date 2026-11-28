@@ -25,7 +25,7 @@ export default function Hero() {
             <strong>CallScope</strong>
             <span>{lang === "ru" ? "Видеообзор · 0:22" : "Product film · RU · 0:22"}</span>
           </figcaption>
-          <video controls playsInline preload="none" poster={media + "callscope.webp"}
+          <video controls playsInline preload="metadata" poster={media + "callscope.webp"}
             aria-label={lang === "ru" ? "Видеообзор CallScope" : "CallScope product film in Russian"}
             src={media + "callscope.mp4"}>
             <track kind="subtitles" srcLang="en" label="English" src={media + "callscope.en.vtt"} default={lang === "en"} />
