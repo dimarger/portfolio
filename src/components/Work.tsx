@@ -13,6 +13,10 @@ export default function Work() {
         <h2 className="section-title">{t.work.title}</h2>
         <p className="work__subtitle">{t.work.subtitle}</p>
 
+        <nav className="project-nav" aria-label={lang === "ru" ? "Перейти к проекту" : "Jump to a project"}>
+          <a href="#callscope">CallScope</a>
+          {projects.map(project => <a key={project.id} href={`#${project.id}`}>{project.title}</a>)}
+        </nav>
         <CallScopeCase />
 
         {projects.length === 0 ? (
@@ -20,7 +24,7 @@ export default function Work() {
         ) : (
           <div className="work__grid">
             {projects.map((project) => (
-              <div key={project.id} className="work-card">
+              <div id={project.id} key={project.id} className="work-card">
                 <div className="work-card__media">
                   <img src={project.image} alt={project.title} loading="lazy" />
                 </div>
@@ -38,9 +42,10 @@ export default function Work() {
                   )}
                   <div className="work-card__actions">
                     <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                      {t.work.openSite}
+                      {project.action[lang]}
                     </a>
-                    <a href={project.githubUrl} target="_blank" rel="noreferrer">
+                    {project.secondary && <a href={project.secondary.url} target="_blank" rel="noreferrer">{project.secondary[lang]}</a>}
+                    <a aria-label={`GitHub · ${project.title}`} href={project.githubUrl} target="_blank" rel="noreferrer">
                       GitHub
                     </a>
                   </div>

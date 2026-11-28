@@ -38,6 +38,11 @@ function App() {
     localStorage.setItem("lang", lang);
   }, [lang]);
 
+  useEffect(() => {
+    const anchor = window.location.hash.slice(1);
+    if (anchor) document.getElementById(anchor)?.scrollIntoView({ behavior: "instant" });
+  }, []);
+
   const themeValue = useMemo(
     () => ({
       theme,
@@ -55,8 +60,8 @@ function App() {
         <Header />
         <main>
           <Hero />
-          <About />
           <Work />
+          <About />
           <Contact />
         </main>
         <Footer />

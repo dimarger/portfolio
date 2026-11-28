@@ -1,10 +1,12 @@
 import { useLanguage } from "../i18n/LanguageContext";
 import { translations } from "../i18n/translations";
 
+const year = new Date().getFullYear();
+
 export default function Footer() {
   const { lang } = useLanguage();
   const t = translations[lang];
-  const year = new Date().getFullYear();
+
 
   return (
     <footer className="site-footer">

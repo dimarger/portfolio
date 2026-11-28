@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
 import { translations } from '../i18n/translations';
 import { callScope } from '../data/callscope';
@@ -7,16 +7,9 @@ import './CallScopeCase.css';
 export default function CallScopeCase() {
   const { lang } = useLanguage();
   const t = translations[lang].callscope;
-  const [selected, setSelected] = useState(0);
+  const [selected, setSelected] = useState(2);
   const [caseOpen, setCaseOpen] = useState(() => window.location.hash === '#callscope-case');
   const screen = callScope.screens[selected];
-  useEffect(() => {
-    // A direct case URL can arrive before the SPA has mounted its anchor.
-    const hash = window.location.hash;
-    if (hash === '#callscope' || hash === '#callscope-case') {
-      document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'auto' });
-    }
-  }, []);
 
   return (
     <article id="callscope" className="callscope" aria-labelledby="callscope-title">
@@ -24,21 +17,22 @@ export default function CallScopeCase() {
         <div>
           <p className="callscope__eyebrow"><span aria-hidden="true" />{t.featured}</p>
           <h3 id="callscope-title" className="callscope__title">{callScope.title}</h3>
-          <p className="callscope__subtitle">{callScope.subtitle}</p>
+          <p className="callscope__subtitle">{lang === "ru" ? "Аналитика звонков отдела продаж" : "Sales call analytics"}</p>
         </div>
         <div className="callscope__intro">
           <p className="callscope__value">{t.value}</p>
           <p className="callscope__description">{t.description}</p>
+          <p className="callscope__description">{lang === "ru" ? "Моя работа — интерфейс отчёта, интеграция транскрипции и анализа, хранение записей и доступ по ролям." : "My work covers the reporting interface, transcription and analysis integration, recording storage and role-based access."}</p>
           <div className="callscope__actions">
             <a className="callscope__button callscope__button--primary" href="#callscope-case" onClick={() => setCaseOpen(true)}>{t.viewCase}<span aria-hidden="true">↗</span></a>
-            <a className="callscope__button" href={callScope.liveUrl} target="_blank" rel="noopener noreferrer">Private demo<span aria-hidden="true">↗</span></a>
+            <a className="callscope__button" href={callScope.liveUrl} target="_blank" rel="noopener noreferrer">{lang === "ru" ? "Войти по ключу" : "Sign in with a key"}<span aria-hidden="true">↗</span></a>
           </div>
           <p className="callscope__access-note">{t.accessNote} <a href="#contact">{t.requestDemo}</a></p>
         </div>
       </div>
 
       <figure className="callscope__preview" aria-live="polite">
-        <div className="callscope__frame-bar"><span>CallScope <span aria-hidden="true">/</span> {screen.label[lang]}</span><span className="callscope__production">Production</span></div>
+        <div className="callscope__frame-bar"><span>CallScope <span aria-hidden="true">/</span> {screen.label[lang]}</span><span className="callscope__production">{lang === "ru" ? "Демо" : "Demo"}</span></div>
         <img key={screen.id} className="callscope__screen" src={screen.image} alt={screen.alt[lang]} width="1440" height="1000" loading="lazy" decoding="async" />
         <figcaption><strong>{screen.caption[lang]}</strong><span>{t.demoData}<a href={screen.image} target="_blank" rel="noopener noreferrer">{t.enlarge}</a></span></figcaption>
       </figure>

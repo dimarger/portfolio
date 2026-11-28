@@ -30,14 +30,14 @@ export default function Header() {
           <button
             className="control-btn"
             onClick={() => setLang(lang === "ru" ? "en" : "ru")}
-            aria-label="Toggle language"
+            aria-label={lang === "ru" ? "Switch to English" : "Переключить на русский"}
           >
             {lang === "ru" ? "EN" : "RU"}
           </button>
           <button
             className="control-btn control-btn--icon"
             onClick={toggleTheme}
-            aria-label="Toggle theme"
+            aria-label={lang === "ru" ? "Сменить тему" : "Switch theme"}
           >
             {theme === "light" ? (
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6">

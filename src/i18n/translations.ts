@@ -8,11 +8,11 @@ export const translations = {
       contact: "Контакты",
     },
     hero: {
-      kicker: "Веб-разработчик",
-      title: "Дмитрий\nМоисеенко",
+      kicker: "Дмитрий Моисеенко · Веб-разработчик",
+      title: "Разрабатываю CRM и личные кабинеты",
       subtitle:
-        "Создаю сайты и веб-приложения — от интерфейса до сервера.",
-      cta: "Смотреть работы",
+        "Онлайн-запись для салона, разбор звонков для отдела продаж, каталог для агентства недвижимости. Ниже можно попробовать каждый сценарий.",
+      cta: "Выбрать проект",
     },
     about: {
       title: "Обо мне",
@@ -31,7 +31,7 @@ export const translations = {
     },
     contact: {
       title: "Контакты",
-      text: "Открыт для новых проектов и предложений.",
+      text: "Пришлите задачу, пример и желаемый срок. Обсудим, что войдёт в первую версию и сколько будет стоить разработка.",
       cta: "Написать в Telegram",
     },
     footer: {
@@ -43,16 +43,16 @@ export const translations = {
     },
     callscope: {
       featured: 'Главный проект · Full-stack SaaS',
-      value: 'От разговоров — к понятным решениям для отдела продаж.',
-      description: 'CallScope — веб-сервис для анализа звонков отдела продаж. Система транскрибирует разговор, оценивает работу менеджера, выявляет ошибки и возражения, определяет потенциал сделки и формирует рекомендации. Дополнительно доступна аналитика по менеджерам, периодам и рискам.',
-      viewCase: 'Подробнее о проекте',
+      value: 'Клиент готов приехать на тест-драйв. Когда его ждут?',
+      description: 'В демонстрационном звонке менеджер назвал часы работы и упустил договорённость о встрече. В карточке звонка руководитель видит цитату, риск для сделки и рекомендацию уточнить дату.',
+      viewCase: 'Как устроен анализ',
       accessNote: 'Демо доступно по ключу.', requestDemo: 'Запросить доступ',
       screens: 'Экраны CallScope', demoData: 'Реальный интерфейс · демонстрационные данные',
       enlarge: 'Открыть скриншот',
       capabilitiesTitle: 'Что умеет',
       capabilities: ['AI-анализ звонков', 'Оценка менеджеров', 'Возражения и ошибки', 'Risk / opportunity', 'Рекомендации', 'Аналитика команды', 'Лицензирование и роли'],
       engineering: 'Возобновляемая загрузка TUS, приватное аудиохранилище и серверная проверка доступа.',
-      caseTitle: 'Разбор кейса: задача, решение и ценность',
+      caseTitle: 'Как устроен анализ звонка',
       caseSections: [
         {title: 'Видеть качество продаж', text: 'Руководителю нужен не просто текст разговора, а понимание: что хотел клиент, как работал менеджер и был ли согласован следующий шаг.'},
         {title: 'Разбирать на фактах', text: 'Транскрипция разделена по спикерам. Анализ связывает критерии, ошибки, возражения и рекомендации с конкретными фрагментами разговора. Итог сохраняется в карточке звонка.'},
@@ -71,11 +71,11 @@ export const translations = {
       contact: "Contact",
     },
     hero: {
-      kicker: "Web Developer",
-      title: "Dmitry\nMoiseenko",
+      kicker: "Dmitry Moiseenko · Web developer",
+      title: "I build CRMs and customer portals",
       subtitle:
-        "I build websites and web applications — from interface to server.",
-      cta: "View work",
+        "Explore a salon booking flow, a sales call report and a searchable property catalog.",
+      cta: "Browse projects",
     },
     about: {
       title: "About",
@@ -94,7 +94,7 @@ export const translations = {
     },
     contact: {
       title: "Contact",
-      text: "Open for new projects and proposals.",
+      text: "Send a brief, a reference and your target date. We can work out the scope and cost of the first version.",
       cta: "Message on Telegram",
     },
     footer: {
@@ -106,15 +106,15 @@ export const translations = {
     },
     callscope: {
       featured: 'Featured project · Full-stack SaaS',
-      value: 'Turn sales conversations into clear decisions.',
-      description: 'CallScope is a sales call intelligence platform. It transcribes conversations, evaluates manager performance, identifies mistakes and objections, assesses deal potential and provides recommendations. Team, period and risk analytics bring the individual calls together.',
-      viewCase: 'View case', accessNote: 'Demo access requires a key.', requestDemo: 'Request access',
+      value: 'A buyer wants a test drive. Did anyone agree on a time?',
+      description: 'In this sample call, the salesperson gives opening hours and misses the appointment. The report shows the manager the quote, the risk and a suggested follow-up.',
+      viewCase: 'How the analysis works', accessNote: 'Demo access requires a key.', requestDemo: 'Request access',
       screens: 'CallScope screens', demoData: 'Actual product interface · demo data',
       enlarge: 'View full-size',
       capabilitiesTitle: 'Capabilities',
       capabilities: ['AI call analysis', 'Manager evaluation', 'Objections & mistakes', 'Risk / opportunity', 'Recommendations', 'Team analytics', 'Licensing & roles'],
       engineering: 'Resumable TUS uploads, private audio storage and server-side access checks.',
-      caseTitle: 'The case: challenge, solution and value',
+      caseTitle: 'How a sales call is analyzed',
       caseSections: [
         {title: 'See sales quality', text: 'A sales leader needs more than a transcript: what the customer wanted, how the manager handled the conversation and whether a next step was agreed.'},
         {title: 'Stay grounded in evidence', text: 'Speaker-separated transcripts support a structured analysis. Criteria, mistakes, objections and recommendations connect to specific conversation excerpts, with results saved in the call report.'},
